@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sand text-ink font-sans;
+  background-image:
+    radial-gradient(circle at top left, rgba(14, 116, 144, 0.16), transparent 28%),
+    linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.9)),
+    radial-gradient(circle at 1px 1px, rgba(7,17,31,0.06) 1px, transparent 0);
+  background-size: auto, auto, 24px 24px;
+}
+
+.panel {
+  @apply rounded-3xl border border-white/60 bg-white/80 shadow-panel backdrop-blur;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-tide focus:ring-2 focus:ring-tide/20;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-2xl bg-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-tide;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-2xl border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-tide hover:text-tide;
+}
+

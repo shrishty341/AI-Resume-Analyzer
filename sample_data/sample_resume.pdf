@@ -1,0 +1,55 @@
+%PDF-1.1
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 403 >>
+stream
+BT
+/F1 12 Tf
+72 740 Td
+(JOHN DOE) Tj
+0 -18 Td
+(Python Backend Engineer) Tj
+0 -18 Td
+(EXPERIENCE) Tj
+0 -18 Td
+(Built FastAPI and PostgreSQL services for analytics products.) Tj
+0 -18 Td
+(Integrated Docker, JWT authentication, OpenAI API, spaCy, and NLTK workflows.) Tj
+0 -18 Td
+(Led REST API design and collaborated with React and Next.js frontend teams.) Tj
+0 -18 Td
+(EDUCATION) Tj
+0 -18 Td
+(B.Tech in Computer Science) Tj
+0 -18 Td
+(PROJECTS) Tj
+0 -18 Td
+(Resume analyzer using Python, NLP, Docker, and cloud deployment.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000063 00000 n 
+0000000122 00000 n 
+0000000248 00000 n 
+0000000702 00000 n 
+trailer
+<< /Root 1 0 R /Size 6 >>
+startxref
+780
+%%EOF
+

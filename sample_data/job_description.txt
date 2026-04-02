@@ -1,0 +1,4 @@
+Senior Backend Engineer
+
+We are looking for a Python backend engineer with strong FastAPI, PostgreSQL, Docker, JWT authentication, NLP, OpenAI API integration, and cloud deployment experience. You will partner with frontend teams using React and Next.js, build REST APIs, design scalable data models, and ship analytics dashboards.
+
